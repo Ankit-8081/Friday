@@ -1,0 +1,9 @@
+config/api_keys.json
+memory/long_term.json
+memory/session.json
+memory/pinned.json
+memory/*.corrupt
+.deps_ok
+__pycache__/
+*.pyc
+*.tmp

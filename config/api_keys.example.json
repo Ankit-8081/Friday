@@ -1,0 +1,10 @@
+{
+  "os_system": "windows",
+  "assistant_name": "FRIDAY",
+  "voice_enabled": true,
+  "camera_index": 0,
+  "wake_word": "friday",
+  "gemini_api_key": "",
+  "elevenlabs_api_key": "",
+  "clipdrop_api_key": ""
+}
